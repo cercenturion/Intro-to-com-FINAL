@@ -1,0 +1,60 @@
+:root {
+  --ink: #22362e;
+  --green: #285543;
+  --line: #d9ddd3;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #faf9f4;
+  color: var(--ink);
+  font: 1rem/1.55 system-ui, sans-serif;
+}
+header, footer {
+  background: var(--ink);
+  color: white;
+  padding: 1rem max(5%, calc((100% - 74rem) / 2));
+}
+header { border-bottom: 4px solid #d09466; }
+.brand, h1, h2 { font-family: Georgia, serif; }
+.brand { color: white; font-size: 2.4rem; font-weight: bold; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .5rem; }
+nav a { padding: .3rem 0; color: white; text-decoration: none; }
+nav a:hover, nav [aria-current] { text-decoration: underline; text-underline-offset: .35rem; }
+main { max-width: 76rem; min-height: 65vh; margin: auto; padding: 2rem 1rem 3rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.1; margin: .25rem 0 1rem; }
+h2 { font-size: 1.7rem; margin: 1.8rem 0 1rem; }
+h3 { font-size: 1.1rem; line-height: 1.35; margin: 1rem 0 .25rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.1rem; }
+article, form, main li {
+  background: white;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+}
+article { display: flex; flex-direction: column; align-items: start; overflow-wrap: anywhere; }
+article img { width: 100%; height: 12rem; object-fit: contain; border-bottom: 1px solid var(--line); }
+article p { margin: .4rem 0; }
+article > p:last-child { margin: auto 0 0; padding-top: 1rem; width: 100%; }
+article strong { font-size: 1.15rem; }
+a, summary { color: var(--green); }
+.action, button { cursor: pointer; }
+button {
+  padding: .6rem 1rem;
+  border: 0;
+  border-radius: .35rem;
+  background: var(--green);
+  color: white;
+  font: inherit;
+  transition: background .15s;
+}
+article button { width: 100%; }
+button:hover { background: #183e2e; }
+:focus-visible { outline: 3px solid #ab541e; outline-offset: 3px; }
+aside { margin: 1.5rem 0; }
+main ul { list-style: none; padding: 0; max-width: 40rem; }
+main li { margin: .5rem 0; }
+main li span, label { display: block; }
+form { max-width: 38rem; }
+input, textarea { width: 100%; margin: .25rem 0 1rem; padding: .6rem; font: inherit; }
