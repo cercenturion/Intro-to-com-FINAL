@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OriginalWear</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #ffffff;
+            color: #222;
+        }
+
+        header {
+            background-color: #f2f0eb;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        .intro h2 {
+            margin-bottom: 10px;
+        }
+
+        .products {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto 50px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .product {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+            background-color: #fff;
+        }
+
+        .product img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            margin: 12px 0 6px;
+        }
+
+        .product p {
+            margin: 6px 0;
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #666;
+        }
+
+        footer {
+            background-color: #f2f0eb;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (min-width: 700px) {
+            .products {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (max-width: 450px) {
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .product img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>OriginalWear</h1>
+        <p>Simple clothes for everyday use</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="intro" id="home">
+        <h2>Welcome to Our Store</h2>
+        <p>Find comfortable and stylish clothes at affordable prices.</p>
+    </section>
+
+    <section class="products" id="products">
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80" alt="Ivory sweatshirt">
+            <h3>Ivory Sweatshirt</h3>
+            <p>₱1,500</p>
+            <button onclick="addToCart('Ivory Sweatshirt')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80" alt="White shirt">
+            <h3>Classic White Shirt</h3>
+            <p>₱650</p>
+            <button onclick="addToCart('Classic White Shirt')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80" alt="Jacket">
+            <h3>Casual Jacket</h3>
+            <p>₱2,200</p>
+            <button onclick="addToCart('Casual Jacket')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" alt="Crewneck shirt">
+            <h3>Basic Crewneck</h3>
+            <p>₱1,200</p>
+            <button onclick="addToCart('Basic Crewneck')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=600&q=80" alt="Chino pants">
+            <h3>Chino Pants</h3>
+            <p>₱1,800</p>
+            <button onclick="addToCart('Chino Pants')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Overshirt">
+            <h3>Utility Overshirt</h3>
+            <p>₱1,950</p>
+            <button onclick="addToCart('Utility Overshirt')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=600&q=80" alt="Polo shirt">
+            <h3>Classic Polo</h3>
+            <p>₱950</p>
+            <button onclick="addToCart('Classic Polo')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80" alt="Denim jeans">
+            <h3>Denim Jeans</h3>
+            <p>₱1,700</p>
+            <button onclick="addToCart('Denim Jeans')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80" alt="Canvas tote bag">
+            <h3>Canvas Tote Bag</h3>
+            <p>₱450</p>
+            <button onclick="addToCart('Canvas Tote Bag')">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=600&q=80" alt="Baseball cap">
+            <h3>Baseball Cap</h3>
+            <p>₱550</p>
+            <button onclick="addToCart('Baseball Cap')">Add to Cart</button>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3>Contact Us</h3>
+        <p>Email: originalwear@example.com</p>
+        <p>&copy; 2026 Everyday Clothing</p>
+    </footer>
+
+    <script>
+        function addToCart(productName) {
+            alert(productName + " has been added to your cart!");
+        }
+    </script>
+
+</body>
+</html>
